@@ -22,7 +22,7 @@ Built with Create React App and styled for responsive usage.
 ### Installation & Running Locally  
 1. Clone the repo:  
    ```bash
-   git clone https://github.com/chetana-solanki/weather-app.git
+   git clone  https://github.com/abhishek14062002/weather_App.git
    cd weather-app
 
 2. Install dependencies:
